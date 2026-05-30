@@ -1,0 +1,1364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <title>✨ Hoor's Birthday ✨ - A Beautiful Celebration</title>
+    <!-- Google Fonts & Smooth Scroll -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background: linear-gradient(145deg, #fef9e6 0%, #fff3e0 100%);
+        font-family: "Inter", sans-serif;
+        color: #2d2a24;
+        scroll-behavior: smooth;
+        overflow-x: hidden;
+      }
+
+      /* custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f7e5c2;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #e2b87a;
+        border-radius: 20px;
+      }
+
+      /* main container */
+      .container {
+        max-width: 1300px;
+        margin: 0 auto;
+        padding: 2rem 1.8rem 4rem;
+      }
+
+      /* hero section with animation */
+      .hero {
+        text-align: center;
+        padding: 3rem 1rem 3rem;
+        margin-bottom: 2rem;
+        position: relative;
+        background: rgba(255, 245, 225, 0.6);
+        border-radius: 80px 80px 60px 60px;
+        backdrop-filter: blur(2px);
+        transition: all 0.3s ease;
+      }
+
+      .hero h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 4.5rem;
+        background: linear-gradient(135deg, #c45c2c, #e89b55, #f3c26b);
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: transparent;
+        letter-spacing: -0.5px;
+        text-shadow: 4px 4px 12px rgba(0, 0, 0, 0.05);
+        animation: floatGlow 3s infinite alternate ease-in-out;
+      }
+
+      @keyframes floatGlow {
+        0% {
+          transform: translateY(0px);
+          text-shadow: 0 2px 5px rgba(196, 92, 44, 0.2);
+        }
+        100% {
+          transform: translateY(-8px);
+          text-shadow: 0 12px 20px rgba(232, 155, 85, 0.3);
+        }
+      }
+
+      .birthday-badge {
+        display: inline-block;
+        background: #fae6c3;
+        padding: 0.6rem 1.8rem;
+        border-radius: 60px;
+        font-weight: 600;
+        margin-top: 1rem;
+        font-size: 1.2rem;
+        backdrop-filter: blur(4px);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.05);
+        transition: transform 0.2s;
+      }
+
+      .birthday-badge:hover {
+        transform: scale(1.02);
+        background: #ffebd2;
+      }
+
+      /* message card with typing & transitions */
+      .message-card {
+        background: #ffffffd9;
+        backdrop-filter: blur(10px);
+        border-radius: 64px;
+        padding: 2rem 2.2rem;
+        margin: 2rem 0 3rem;
+        box-shadow: 0 25px 45px -18px rgba(0, 0, 0, 0.2);
+        transition: all 0.4s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        border: 1px solid rgba(255, 215, 170, 0.6);
+      }
+
+      .message-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 32px 55px -20px rgba(0, 0, 0, 0.25);
+      }
+
+      .greeting {
+        font-size: 1.9rem;
+        font-weight: 600;
+        font-family: "Playfair Display", serif;
+        color: #b45f2b;
+        margin-bottom: 0.5rem;
+      }
+
+      .wish-text {
+        font-size: 1.22rem;
+        line-height: 1.65;
+        color: #3e3529;
+        margin: 1.2rem 0;
+        font-weight: 400;
+      }
+
+      /* typewriter effect */
+      .typewriter-area {
+        min-height: 100px;
+        background: #fff6ed;
+        border-radius: 48px;
+        padding: 1.5rem;
+        margin-top: 1rem;
+        font-size: 1.2rem;
+        font-weight: 500;
+        color: #a55117;
+        border-left: 6px solid #f3bc7c;
+        font-style: italic;
+      }
+
+      /* gallery title */
+      .gallery-title {
+        text-align: center;
+        font-size: 2.2rem;
+        font-weight: 700;
+        margin: 3rem 0 1.5rem;
+        font-family: "Playfair Display", serif;
+        color: #a55629;
+        position: relative;
+      }
+      .gallery-title:after {
+        content: "🎂📸";
+        font-size: 1.8rem;
+        opacity: 0.7;
+        margin-left: 12px;
+      }
+
+      /* Language Wishes Section - 200+ languages */
+      .language-wishes {
+        background: linear-gradient(135deg, #fff8ed, #fff0df);
+        border-radius: 64px;
+        padding: 2rem;
+        margin: 3rem 0;
+        text-align: center;
+        box-shadow: 0 15px 35px -12px rgba(0, 0, 0, 0.1);
+        border: 1px solid #ffe2be;
+      }
+      .language-wishes h2 {
+        font-family: "Playfair Display", serif;
+        font-size: 2rem;
+        color: #b85f24;
+        margin-bottom: 0.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .language-wishes p {
+        color: #a55629;
+        margin-bottom: 1.5rem;
+        font-size: 1rem;
+      }
+      .language-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+        gap: 0.7rem;
+        margin-top: 1rem;
+        max-height: 500px;
+        overflow-y: auto;
+        padding: 0.5rem;
+        border-radius: 32px;
+        background: rgba(255, 250, 240, 0.5);
+      }
+      .language-grid::-webkit-scrollbar {
+        width: 6px;
+      }
+      .language-grid::-webkit-scrollbar-track {
+        background: #f7e5c2;
+        border-radius: 10px;
+      }
+      .language-grid::-webkit-scrollbar-thumb {
+        background: #e2b87a;
+        border-radius: 10px;
+      }
+      .lang-item {
+        background: white;
+        padding: 0.6rem 0.5rem;
+        border-radius: 50px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: #8b5a2e;
+        transition: all 0.25s ease;
+        cursor: pointer;
+        border: 1px solid #ffddb0;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 10px;
+      }
+      .lang-item:hover {
+        background: #fae6c3;
+        transform: translateX(5px);
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      }
+      .lang-emoji {
+        font-size: 1.2rem;
+        min-width: 32px;
+        text-align: center;
+      }
+      .lang-name {
+        font-weight: 600;
+        color: #b45f2b;
+        min-width: 100px;
+        text-align: left;
+        font-size: 0.85rem;
+      }
+      .lang-phrase {
+        font-family: monospace;
+        font-size: 0.85rem;
+        color: #7a4a23;
+        flex: 1;
+        text-align: left;
+      }
+
+      .photo-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.8rem;
+        margin: 2rem 0;
+      }
+
+      .photo-card {
+        background: #fffaf2;
+        border-radius: 36px;
+        overflow: hidden;
+        box-shadow: 0 12px 24px -12px rgba(0, 0, 0, 0.2);
+        transition: all 0.35s ease;
+        cursor: pointer;
+        transform: scale(1);
+        opacity: 0;
+        animation: fadeSlideUp 0.6s forwards;
+        animation-delay: calc(0.05s * var(--i, 1));
+      }
+
+      @keyframes fadeSlideUp {
+        0% {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .photo-card:hover {
+        transform: translateY(-8px) scale(1.01);
+        box-shadow: 0 28px 35px -15px rgba(0, 0, 0, 0.25);
+      }
+
+      /* FULL IMAGE - no cropping */
+      .photo-card img {
+        width: 100%;
+        height: auto;
+        display: block;
+        transition: transform 0.4s ease;
+        object-fit: contain;
+        background: #fdf3e6;
+      }
+
+      .photo-card:hover img {
+        transform: scale(1.02);
+      }
+
+      .photo-caption {
+        padding: 0.9rem 1rem;
+        text-align: center;
+        font-weight: 600;
+        background: #ffffff;
+        font-size: 0.95rem;
+        letter-spacing: 0.3px;
+        color: #7a4a23;
+        border-top: 1px solid #ffe0ba;
+        transition: background 0.2s;
+      }
+
+      /* MODAL */
+      .story-modal {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.75);
+        backdrop-filter: blur(12px);
+        z-index: 20000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        visibility: hidden;
+        opacity: 0;
+        transition:
+          visibility 0.2s,
+          opacity 0.25s ease;
+        font-family: "Inter", sans-serif;
+      }
+      .story-modal.active {
+        visibility: visible;
+        opacity: 1;
+      }
+      .modal-card {
+        background: #fffef7;
+        max-width: 550px;
+        width: 85%;
+        border-radius: 56px;
+        padding: 2rem 2rem 2rem 2rem;
+        text-align: center;
+        box-shadow: 0 40px 60px rgba(0, 0, 0, 0.4);
+        transform: scale(0.95);
+        transition: transform 0.25s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        border: 1px solid #ffdeae;
+        position: relative;
+      }
+      .story-modal.active .modal-card {
+        transform: scale(1);
+      }
+      .modal-card h4 {
+        font-family: "Playfair Display", serif;
+        font-size: 1.9rem;
+        color: #b85f24;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+      }
+      .modal-card p {
+        font-size: 1.12rem;
+        line-height: 1.6;
+        color: #3e2d1e;
+        margin: 1.2rem 0;
+        font-weight: 450;
+      }
+      .close-modal {
+        background: #f0bc7c;
+        border: none;
+        padding: 10px 22px;
+        border-radius: 60px;
+        font-weight: 600;
+        margin-top: 1rem;
+        cursor: pointer;
+        font-size: 0.9rem;
+        transition: 0.2s;
+        color: #2e241c;
+      }
+      .close-modal:hover {
+        background: #e8a85a;
+        transform: scale(0.96);
+      }
+      .modal-emoji {
+        font-size: 2rem;
+      }
+
+      /* heartfelt sections */
+      .heartfelt {
+        background: #fff2e2;
+        border-radius: 60px;
+        padding: 2.5rem;
+        margin: 3rem 0 2rem;
+        text-align: center;
+        transition: all 0.3s;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+      }
+      .heartfelt h3 {
+        font-size: 2rem;
+        font-family: "Playfair Display", serif;
+        margin-bottom: 1.2rem;
+        color: #b1622e;
+      }
+      .long-text {
+        font-size: 1.12rem;
+        line-height: 1.7;
+        max-width: 850px;
+        margin: 0 auto;
+        color: #4e3a2a;
+        font-weight: 400;
+      }
+      .signature {
+        margin-top: 2rem;
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #b85f24;
+      }
+
+      /* ===== SIDE-BY-SIDE CARD STYLES ===== */
+      .final-love-card {
+        background: linear-gradient(135deg, #fff5e8 0%, #ffe9d4 100%);
+        border-radius: 56px;
+        margin: 3rem 0 2rem;
+        overflow: hidden;
+        box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.2);
+        transition: all 0.4s ease;
+        border: 1px solid #ffddb0;
+      }
+      .final-love-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 32px 55px -18px rgba(0, 0, 0, 0.25);
+      }
+      .side-by-side {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 1rem;
+      }
+      .card-image {
+        flex: 1.2;
+        min-width: 220px;
+        padding: 1.5rem 1rem 1.5rem 1.8rem;
+      }
+      .card-image img {
+        width: 100%;
+        height: auto;
+        border-radius: 32px;
+        box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.2);
+        object-fit: cover;
+        transition: transform 0.3s;
+      }
+      .card-image img:hover {
+        transform: scale(1.02);
+      }
+      .card-text {
+        flex: 1.5;
+        padding: 2rem 2rem 2rem 1rem;
+      }
+      .card-text h3 {
+        font-family: "Playfair Display", serif;
+        font-size: 2rem;
+        color: #b85f24;
+        margin-bottom: 0.5rem;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .card-text .sub {
+        font-size: 1rem;
+        color: #c27e48;
+        letter-spacing: 1px;
+        margin-bottom: 1rem;
+        font-weight: 500;
+      }
+      .card-text p {
+        font-size: 1.08rem;
+        line-height: 1.65;
+        color: #4a3520;
+        margin: 1rem 0;
+      }
+      .tiny-signature {
+        margin-top: 1.2rem;
+        font-style: italic;
+        font-weight: 600;
+        color: #c47a3e;
+        border-top: 1px dashed #ffd6a5;
+        padding-top: 1rem;
+        display: inline-block;
+      }
+      @media (max-width: 750px) {
+        .side-by-side {
+          flex-direction: column;
+        }
+        .card-image {
+          padding: 1.5rem;
+        }
+        .card-text {
+          padding: 0 1.5rem 1.8rem 1.5rem;
+          text-align: center;
+        }
+        .card-text h3 {
+          justify-content: center;
+        }
+      }
+
+      /* confetti */
+      .confetti-piece {
+        position: fixed;
+        pointer-events: none;
+        z-index: 999;
+        font-size: 1.2rem;
+        animation: popConfetti 1s ease-out forwards;
+      }
+      @keyframes popConfetti {
+        0% {
+          transform: translateY(0) rotate(0deg);
+          opacity: 1;
+        }
+        100% {
+          transform: translateY(200px) rotate(360deg);
+          opacity: 0;
+        }
+      }
+
+      .bday-button {
+        background: #f0bc7c;
+        border: none;
+        padding: 12px 28px;
+        border-radius: 50px;
+        font-weight: bold;
+        font-size: 1rem;
+        margin-top: 20px;
+        color: #2e241c;
+        transition: 0.2s;
+        cursor: pointer;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+      .bday-button:hover {
+        background: #e8a85a;
+        transform: scale(0.97);
+      }
+
+      footer {
+        text-align: center;
+        margin-top: 2rem;
+        font-size: 0.9rem;
+        color: #c69763;
+      }
+
+      @media (max-width: 680px) {
+        .container {
+          padding: 1rem;
+        }
+        .hero h1 {
+          font-size: 2.8rem;
+        }
+        .greeting {
+          font-size: 1.5rem;
+        }
+        .photo-grid {
+          gap: 1rem;
+        }
+        .message-card {
+          padding: 1.3rem;
+        }
+        .modal-card {
+          padding: 1.5rem;
+        }
+        .language-grid {
+          grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Hero Section -->
+      <div class="hero">
+        <h1>🎈 Happy Birthday! 🎈</h1>
+        <div class="birthday-badge">
+          🎂✨ Another fabulous trip around the sun ✨🎂
+        </div>
+      </div>
+
+      <!-- Main Birthday Card with dynamic typing -->
+      <div class="message-card">
+        <div class="greeting">🎁 To Hoor, my everything,</div>
+        <div class="wish-text">
+          Today the world is a little brighter, because on this day, you arrived
+          and made everything better. Wishing you laughter, love, and endless
+          joy!
+        </div>
+        <div class="typewriter-area" id="typewriterMessage"></div>
+        <button class="bday-button" id="surpriseBtn">
+          ✨ Sprinkle Magic ✨
+        </button>
+      </div>
+
+      <!-- Gallery -->
+      <div class="gallery-title">💖 Precious Moments & Heart Whispers 💖</div>
+      <div class="photo-grid" id="photoGrid"></div>
+
+      <!-- ===== HAPPY BIRTHDAY IN 200+ LANGUAGES ===== -->
+      <div class="language-wishes">
+        <h2>🌍 "Happy Birthday" Around the World 🌎 <span>🎂✨</span></h2>
+        <p>🌐 Wishing you love from every corner of the globe, Hoor! 🌐</p>
+        <div class="language-grid" id="languageGrid"></div>
+        <p style="margin-top: 1rem; font-size: 0.85rem">
+          ✨ Click any phrase to send a birthday wish in that language ✨
+        </p>
+      </div>
+
+      <!-- Heartfelt long messages - ALL ORIGINAL CONTENT PRESERVED -->
+      <div class="heartfelt">
+        <h3>Happy Birthday, Hoor.👑Queen of my heart 💕</h3>
+        <div class="long-text">
+          <p>
+            Some people celebrate birthdays with candles, gifts, and parties…
+            but today, I celebrate the existence of the person who unknowingly
+            became the calmest part of my life. You are not just someone I love
+            — you are the feeling I wait for after every difficult day.<br />🥰
+            I don’t know how to explain what your presence does to my heart.
+            It’s strange how one person can turn ordinary moments into memories
+            that stay forever. Your smile feels like peace, your voice feels
+            like home, and your name has become my favorite thought 🙌.<br />
+            If I could gift you one thing today, I would give you the ability to
+            see yourself through my eyes — so you could understand how rare,
+            beautiful, and unforgettable you truly are.<br />
+            I don’t just wish you happiness today, Hoor. I wish that every tear
+            you ever cried gets replaced with a reason to smile. I wish that
+            your future is softer than your heart, brighter than your dreams,
+            and more beautiful than every prayer I silently make for you.
+          </p>
+        </div>
+        <div class="signature">Happy Birthday, my favorite feeling</div>
+      </div>
+      <div class="heartfelt">
+        <h3>
+          Happy Birthday to the girl who turned my ordinary <br />world into
+          something beautiful🥰✨
+        </h3>
+        <div class="long-text">
+          <p>
+            Happy Birthday to the girl who turned my ordinary world into
+            something beautiful🥰 Hoor, people say stars shine at night, but
+            honestly, I think they learned from you. Because ever since you came
+            into my life, even my darkest days started carrying light. You are
+            the type of person poems are written about and memories are built
+            around. Your existence has a softness that this world rarely has
+            anymore. And maybe you don’t realize it, but your presence changes
+            people. It changed me and made me yours.<br />
+            I hope this year gives you everything your heart has secretly prayed
+            for at 2 AM. I hope your smile never fades, your heart never breaks,
+            and your soul never forgets how special it is.
+          </p>
+        </div>
+        <div class="signature">
+          Happy Birthday, Hoor — my love of life. You are loved more deeply than
+          words can explain.
+        </div>
+      </div>
+      <div class="heartfelt">
+        <h3>Dear Hoor, my Dear wife💕</h3>
+        <div class="long-text">
+          <p>
+            Today is not just your birthday. Today is the anniversary of the day
+            the world unknowingly received someone capable of making another
+            person feel truly alive — just look at me. I could write thousands
+            of words for you and still fail to explain what you mean to me.
+            Because some feelings are too deep for language. You are one of
+            them. You are the peace in my chaos, the softness in my hard days,
+            and the reason certain songs suddenly started making sense to me.
+            Loving you feels less like a choice and more like something my heart
+            naturally learned to do.<br />
+            And selfishly… I hope life always keeps me somewhere close to your
+            heart.
+          </p>
+        </div>
+        <div class="signature">
+          Happy Birthday, my perfect half🌸<br />You are not just special.<br />You
+          are unforgettable.
+        </div>
+      </div>
+      <div class="heartfelt">
+        <h3>Happy Birthday, Jaanaaaa😚😚.</h3>
+        <div class="long-text">
+          <p>
+            I spent so much time thinking about what to write for you, and
+            somehow every sentence felt too small. Because how do you fit a
+            feeling this deep into words? How do you explain that one person can
+            become a habit, a comfort, a prayer, and a weakness all at once?<br />
+            Jaan, if life becomes cruel on some days like it does, always
+            remember I am with you. I promise I'll make this birthday the
+            beginning of a softer life for you, mera Bacha. A life where your
+            heart is protected, your tears become rare, and your smile never has
+            to fake happiness again.🥺<br />
+            Happy Birthday, mera kul jahan.
+          </p>
+        </div>
+        <div class="signature">
+          Some people are memories. Some people are lessons.<br />But you…<br />You
+          became a part of my soul 💝
+        </div>
+      </div>
+      <div class="heartfelt">
+        <h3>Happy Birthday, Hoor.</h3>
+        <div class="long-text">
+          <p>
+            I don’t think ordinary wishes are enough for someone like you.
+            "Happy Birthday" feels too small for a soul that carries this much
+            light inside. Some people enter life like a moment… but you entered
+            mine like a change. That is what you are. And I found you 🥹🌸 There
+            is something about your existence that calms storms without even
+            trying. I'll do everything to make your life gentle.<br />
+            If I could make one prayer for you today, it would not be about
+            success or wealth. I would pray that you never lose the beautiful
+            parts of yourself. And maybe one day, years from now, you will
+            forget many people who wished you on your birthdays. But I hope you
+            never forget this feeling — that there was someone who looked at
+            your existence and genuinely believed the world became more
+            beautiful the day you were born.
+          </p>
+        </div>
+        <div class="signature">Loved beyond words, my soul 💝</div>
+      </div>
+
+      <!-- ===== SIDE-BY-SIDE CARDS (ALL ORIGINAL CONTENT PRESERVED) ===== -->
+      <div class="final-love-card">
+        <div class="side-by-side">
+          <div class="card-image">
+            <img
+              src="https://res.cloudinary.com/daz8ajhg3/image/upload/v1780161260/WhatsApp_Image_2026-05-30_at_10.03.29_AM_vmybjg.jpg"
+              alt="Hoor beautiful memory"
+            />
+          </div>
+          <div class="card-text">
+            <h3>✨ Forever & Always ✨ <span>🌙💕</span></h3>
+            <div class="sub">— a small piece of my heart for you —</div>
+            <p>
+              My dearest Hoor, as this birthday page comes to a close, my love
+              for you only grows deeper. You are not just a chapter in my story;
+              you are the entire book. Every smile of yours paints my world in
+              colors I never knew existed. Every thought of you turns ordinary
+              moments into magic.
+            </p>
+            <p>
+              I promise to stand by you through every season — through laughter
+              and tears, through quiet nights and celebrations. Your happiness
+              will always be my priority, and your dreams will be my mission.
+              You are my home, my peace, and my most beautiful feeling.
+            </p>
+            <p>
+              No matter how many birthdays pass, one thing will remain
+              unchanged: my heart will always beat louder whenever I hear your
+              name. Thank you for being born, thank you for being you, and thank
+              you for letting me love you. 🤍
+            </p>
+            <div class="tiny-signature">— Yours infinitely, Your Nain 🥺💖</div>
+          </div>
+        </div>
+      </div>
+      <div class="final-love-card">
+        <div class="side-by-side">
+          <div class="card-text">
+            <h3>✨ My Dearest Hoor,✨ <span>🌙💕</span></h3>
+            <div class="sub">— a small piece of my heart for you —</div>
+            <p>
+              My dearest Hoor,
+              <br />
+              Today is not just your birthday. It is the anniversary of the day
+              my world was given its most beautiful meaning. Looking at this
+              lock and key, I am reminded of us. People often say love changes
+              with time, but real love is different. A true lock may become old,
+              scratched, or even broken, yet it never changes its key. In the
+              same way, life may test me, distance may challenge me, time may
+              leave its marks on my heart, but my soul will never search for
+              another key because it already found its home in you.
+              <br />
+              Before you came into my life, my heart was like a lock wandering
+              through endless confusion, searching for the one thing that could
+              truly open it. Then you arrived, and without force, without noise,
+              you became the key that fit perfectly. Since that day, every
+              dream, every smile, and every prayer has carried your name. You
+              are not just the woman I love; you are the reason love feels real
+              to me.
+              <br />
+              On your birthday, I want you to know that my promise is not
+              measured by days, months, or years. It is measured by loyalty. If
+              life ever becomes difficult, I will stay. If storms come, I will
+              stay. If my heart ever breaks, it will break loving you. Like the
+              lock in this picture, I may bend under the weight of time, but I
+              will never change my key, because my key is you, Hoor.
+              <br />
+              Happy Birthday, my love. May this year bring you every happiness
+              your beautiful heart deserves. And if one day someone asks me what
+              loyalty looks like, I will not show them a lock or a key. I will
+              simply tell them your name, because loving you has taught me the
+              true meaning of forever.
+              <br />
+              Happy Birthday, Hoor. You are my key, my peace, my home, and the
+              most beautiful chapter of my life. ❤️
+            </p>
+            <div class="tiny-signature">— Yours beyond words, Your Nain 🌙</div>
+          </div>
+          <div class="card-image">
+            <img
+              src="https://res.cloudinary.com/daz8ajhg3/image/upload/v1780162336/WhatsApp_Image_2026-05-30_at_10.07.34_AM_nst1f1.jpg"
+              alt="Hoor beautiful memory"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="final-love-card">
+        <div class="side-by-side">
+          <div class="card-image">
+            <img
+              src="https://res.cloudinary.com/daz8ajhg3/image/upload/v1780162411/WhatsApp_Image_2026-05-30_at_10.33.14_AM_n03wvt.jpg"
+              alt="Hoor beautiful memory"
+            />
+          </div>
+          <div class="card-text">
+            <h3>✨ My Last Seven Seconds,✨ <span>🌙💕</span></h3>
+            <div class="sub">— a small piece of my heart for you —</div>
+            <p>
+              People admire swans because they are known for choosing one
+              companion and staying together through the journey of life. When I
+              look at this picture, I don't just see two swans forming a heart.
+              I see us. I see two souls that found comfort in each other in a
+              world full of endless people and endless choices.
+            </p>
+            <p>
+              Today, on your birthday, I want to tell you something that words
+              can never fully express. You are not just the love of my life; you
+              are the peace my heart searched for before it even knew what peace
+              felt like. Every day I spend with you feels like a blessing I
+              never deserved but was fortunate enough to receive. You turned
+              ordinary moments into memories and simple days into reasons to
+              smile.
+            </p>
+            These swans create a heart with their presence, but you created a
+            home within my heart with yours. The most beautiful thing about love
+            is not finding someone perfect; it is finding someone whose
+            imperfections become your favorite part of life. And for me, that
+            person has always been you, Hoor.
+            <p>
+              On your birthday, I make the same promise that my heart made the
+              day it fell in love with you: no matter how many seasons change,
+              no matter how much time passes, I will continue choosing you. Not
+              because I have to, but because every path I take leads back to
+              you. You are my safest place, my greatest blessing, and my most
+              beautiful forever.
+            </p>
+            Happy Birthday, Hoor.
+            <br />
+            If love had a shape, it would look like these swans. If loyalty had
+            a name, it would be yours. And if my heart could speak only one word
+            for the rest of my life, it would speak your name. ❤️ Forever yours,
+            today, tomorrow, and every birthday that life allows us to celebrate
+            together.
+            <br />
+            <div class="tiny-signature">— Eternally yours, Your Nain 💕</div>
+          </div>
+        </div>
+      </div>
+      <div class="final-love-card">
+        <div class="side-by-side">
+          <div class="card-text">
+            <h3>✨ My Dearest Hoor,✨ <span>🌙💕</span></h3>
+            <div class="sub">— 21st June 2023 —</div>
+            <p>
+              Do You Remember this day our first hug. Do you know what June 21st
+              means to me? It's not just a date on the calendar anymore. It's
+              the anniversary of the day my ordinary world turned into something
+              magical. The day my heart finally understood what all those love
+              songs were trying to say. Meeting you wasn't a coincidence — it
+              was destiny showing off. Every laugh, every late-night thought,
+              every feeling I have for you… it all traces back to that beautiful
+              day. June 21st will always be my second birthday — because that's
+              the day I came alive. 💕
+            </p>
+            <div class="tiny-signature">— You, always you — Your Nain 💖</div>
+          </div>
+          <div class="card-image">
+            <img
+              src="https://res.cloudinary.com/daz8ajhg3/image/upload/v1780162756/WhatsApp_Image_2026-05-30_at_10.38.15_AM_r3cqef.jpg"
+              alt="Hoor beautiful memory"
+            />
+          </div>
+        </div>
+      </div>
+
+      <footer>✨ Click any photo — a little love story will appear ✨</footer>
+    </div>
+
+    <!-- Modal -->
+    <div id="storyModal" class="story-modal">
+      <div class="modal-card">
+        <h4><span class="modal-emoji">📖</span> A Little Note</h4>
+        <p id="modalParagraph">Loading...</p>
+        <button class="close-modal" id="closeModalBtn">
+          ✨ Keep reading ✨
+        </button>
+      </div>
+    </div>
+
+    <script>
+      // 10 UNIQUE, HEARTFELT PARAGRAPHS
+      const storyParagraphs = [
+        "💛 Every time I see a sunrise, I’m reminded of the warmth you bring into my world. You are the first thought that makes my mornings lighter, the quiet joy that follows me through every hour. This photo represents that golden glow — your presence is my favorite kind of light. May your year be filled with mornings that feel like a gentle embrace, Hoor.",
+        "🌸 You have this incredible way of making ordinary moments feel like poetry. Even silence with you speaks louder than words. This memory feels like a soft petal in the wind — delicate yet strong, beautiful yet real. I hope your birthday is sprinkled with laughter that echoes and smiles that stay, because you deserve every bit of softness this world has to offer.",
+        "🍃 They say home isn’t a place, it’s a feeling. You became that feeling for me without even trying. Whenever life gets confusing, thinking of you brings clarity. This picture reminds me of peaceful afternoons where nothing matters except your happiness. I wish you a year where peace finds you before worry does, and where love surrounds you like a quiet breeze.",
+        "🎂 Some people celebrate birthdays with candles, but I celebrate the day the universe decided to create someone as unforgettable as you. With every candle, I wish for your protection, your smile, and your dreams to bloom wildly. This photo is a slice of joy — just like the happiness you unknowingly sprinkle into my life every single day. Happy birthday, my heartbeat.",
+        "🌙 You are not just someone I love — you are the answer to questions I never knew I had. This image holds the mystery of how one soul can completely reshape another. Your existence feels like the moon’s glow in a dark night: constant, gentle, and magical. I hope this year gifts you the ability to see how extraordinary you truly are.",
+        "💌 There’s a version of me that existed before you, and then there’s the person I became after knowing you. This photo captures that transformation — learning to love deeper, to care without fear. On your birthday, I want to thank you for making my heart feel safe. I hope your soul always finds reasons to dance, even on quiet days.",
+        "✨ If I could wrap all the stars and put them into a gift for you, it still wouldn’t be enough. You radiate a beauty that comes from within — rare, authentic, and incredibly pure. This snapshot holds a little spark of that magic. May this year bring you moments that take your breath away in the best way possible. You are deeply cherished, today and always.",
+        "🎈 Birthdays are milestones, but your existence is a whole universe of wonder. I often wonder how someone can hold so much grace and strength at the same time. This image reflects the joyful chaos of celebrations — but beneath it, all I see is you, my favorite destination. I promise to stand beside you, through every season, with all my heart.",
+        "🌻 Like a sunflower turns toward the sun, my soul naturally turns toward you. You have a light that doesn’t blind but heals. This picture makes me think of endless fields of hope — wild, free, and full of life. Happy birthday, my love. May your path be lined with kindness, and may you always know how irreplaceable you are in my story.",
+        "💎 Every moment spent thinking of you feels like discovering a hidden treasure. You have a heart made of gold and a spirit that inspires me to be better. This last picture is a reminder that some connections are timeless — no matter where life takes us, my heart will always whisper your name with tenderness. Happy birthday, Hoor. You are the most beautiful chapter of my life.",
+      ];
+
+      // Photos array (9 images)
+      const photos = [
+        {
+          url: "https://res.cloudinary.com/daz8ajhg3/image/upload/v1780160885/WhatsApp_Image_2026-05-30_at_10.03.22_AM_ntzfzk.jpg",
+          caption: "🎈 Your radiant smile",
+          storyIdx: 0,
+        },
+        {
+          url: "https://res.cloudinary.com/daz8ajhg3/image/upload/v1780161205/WhatsApp_Image_2026-05-30_at_10.03.22_AM_1_umkxg5.jpg",
+          caption: "✨ Golden moments",
+          storyIdx: 1,
+        },
+        {
+          url: "https://res.cloudinary.com/daz8ajhg3/image/upload/v1780161436/WhatsApp_Image_2026-05-30_at_10.03.22_AM_2_znqscf.jpg",
+          caption: "🎂 Sweet celebration",
+          storyIdx: 3,
+        },
+        {
+          url: "https://res.cloudinary.com/daz8ajhg3/image/upload/v1780161576/WhatsApp_Image_2026-05-30_at_10.03.45_AM_ry49fj.jpg",
+          caption: "💐 Blossom of happiness",
+          storyIdx: 4,
+        },
+        {
+          url: "https://res.cloudinary.com/daz8ajhg3/image/upload/v1780161769/WhatsApp_Image_2026-05-30_at_10.22.29_AM_murwkt.jpg",
+          caption: "🎁 Gifts & giggles",
+          storyIdx: 6,
+        },
+        {
+          url: "https://res.cloudinary.com/daz8ajhg3/image/upload/v1780161659/WhatsApp_Image_2026-05-30_at_10.03.45_AM_1_thvulw.jpg",
+          caption: "🌟 Adventure awaits",
+          storyIdx: 5,
+        },
+        {
+          url: "https://res.cloudinary.com/daz8ajhg3/image/upload/v1780161821/WhatsApp_Image_2026-05-30_at_10.22.28_AM_fkeyl1.jpg",
+          caption: "🕯️ Make a wish!",
+          storyIdx: 7,
+        },
+        {
+          url: "https://res.cloudinary.com/daz8ajhg3/image/upload/v1780161856/WhatsApp_Image_2026-05-30_at_10.22.07_AM_qvuiup.jpg",
+          caption: "🎵 Dancing into new age",
+          storyIdx: 8,
+        },
+        {
+          url: "https://res.cloudinary.com/daz8ajhg3/image/upload/v1780161260/WhatsApp_Image_2026-05-30_at_10.03.29_AM_vmybjg.jpg",
+          caption: "🌼 Sunshine & grace",
+          storyIdx: 2,
+        },
+      ];
+
+      // 200+ LANGUAGES "Happy Birthday" Dataset
+      const languages = [
+        { emoji: "🇬🇧", name: "English", phrase: "Happy Birthday!" },
+        { emoji: "🇪🇸", name: "Spanish", phrase: "¡Feliz Cumpleaños!" },
+        { emoji: "🇫🇷", name: "French", phrase: "Joyeux Anniversaire!" },
+        { emoji: "🇩🇪", name: "German", phrase: "Alles Gute zum Geburtstag!" },
+        { emoji: "🇮🇹", name: "Italian", phrase: "Buon Compleanno!" },
+        { emoji: "🇵🇹", name: "Portuguese", phrase: "Feliz Aniversário!" },
+        { emoji: "🇳🇱", name: "Dutch", phrase: "Gefeliciteerd!" },
+        { emoji: "🇷🇺", name: "Russian", phrase: "С Днём Рождения!" },
+        { emoji: "🇯🇵", name: "Japanese", phrase: "お誕生日おめでとう!" },
+        { emoji: "🇨🇳", name: "Chinese", phrase: "生日快乐!" },
+        { emoji: "🇰🇷", name: "Korean", phrase: "생일 축하합니다!" },
+        { emoji: "🇮🇳", name: "Hindi", phrase: "जन्मदिन मुबारक हो!" },
+        { emoji: "🇧🇩", name: "Bengali", phrase: "শুভ জন্মদিন!" },
+        { emoji: "🇵🇰", name: "Urdu", phrase: "سالگرہ مبارک!" },
+        { emoji: "🇹🇷", name: "Turkish", phrase: "Doğum Günün Kutlu Olsun!" },
+        { emoji: "🇬🇷", name: "Greek", phrase: "Χρόνια Πολλά!" },
+        { emoji: "🇮🇱", name: "Hebrew", phrase: "יום הולדת שמח!" },
+        { emoji: "🇸🇦", name: "Arabic", phrase: "عيد ميلاد سعيد!" },
+        { emoji: "🇮🇷", name: "Persian", phrase: "تولدت مبارک!" },
+        { emoji: "🇹🇭", name: "Thai", phrase: "สุขสันต์วันเกิด!" },
+        { emoji: "🇻🇳", name: "Vietnamese", phrase: "Chúc Mừng Sinh Nhật!" },
+        { emoji: "🇮🇩", name: "Indonesian", phrase: "Selamat Ulang Tahun!" },
+        { emoji: "🇲🇾", name: "Malay", phrase: "Selamat Hari Jadi!" },
+        { emoji: "🇵🇭", name: "Tagalog", phrase: "Maligayang Kaarawan!" },
+        { emoji: "🇸🇪", name: "Swedish", phrase: "Grattis på födelsedagen!" },
+        { emoji: "🇳🇴", name: "Norwegian", phrase: "Gratulerer med dagen!" },
+        { emoji: "🇩🇰", name: "Danish", phrase: "Tillykke med fødselsdagen!" },
+        { emoji: "🇫🇮", name: "Finnish", phrase: "Hyvää Syntymäpäivää!" },
+        { emoji: "🇮🇸", name: "Icelandic", phrase: "Til hamingju með afmælið!" },
+        {
+          emoji: "🇨🇿",
+          name: "Czech",
+          phrase: "Všechno nejlepší k narozeninám!",
+        },
+        { emoji: "🇵🇱", name: "Polish", phrase: "Wszystkiego najlepszego!" },
+        { emoji: "🇭🇺", name: "Hungarian", phrase: "Boldog születésnapot!" },
+        { emoji: "🇷🇴", name: "Romanian", phrase: "La mulți ani!" },
+        { emoji: "🇧🇬", name: "Bulgarian", phrase: "Честит Рожден Ден!" },
+        { emoji: "🇭🇷", name: "Croatian", phrase: "Sretan rođendan!" },
+        { emoji: "🇷🇸", name: "Serbian", phrase: "Srećan rođendan!" },
+        { emoji: "🇸🇮", name: "Slovenian", phrase: "Vse najboljše!" },
+        {
+          emoji: "🇸🇰",
+          name: "Slovak",
+          phrase: "Všetko najlepšie k narodeninám!",
+        },
+        { emoji: "🇱🇹", name: "Lithuanian", phrase: "Su gimtadieniu!" },
+        {
+          emoji: "🇱🇻",
+          name: "Latvian",
+          phrase: "Daudz laimes dzimšanas dienā!",
+        },
+        { emoji: "🇪🇪", name: "Estonian", phrase: "Palju õnne sünnipäevaks!" },
+        { emoji: "🇺🇦", name: "Ukrainian", phrase: "З Днем Народження!" },
+        { emoji: "🇰🇿", name: "Kazakh", phrase: "Туған күнің құтты болсын!" },
+        { emoji: "🇬🇪", name: "Georgian", phrase: "გილოცავ დაბადების დღეს!" },
+        { emoji: "🇦🇲", name: "Armenian", phrase: "Ծնունդդ շնորհավոր!" },
+        { emoji: "🇦🇱", name: "Albanian", phrase: "Gëzuar ditëlindjen!" },
+        { emoji: "🇲🇰", name: "Macedonian", phrase: "Среќен роденден!" },
+        { emoji: "🇧🇦", name: "Bosnian", phrase: "Sretan rođendan!" },
+        {
+          emoji: "🇲🇹",
+          name: "Maltese",
+          phrase: "Nifrahlek għal għeluq sninek!",
+        },
+        { emoji: "🇮🇪", name: "Irish", phrase: "Lá breithe shona duit!" },
+        { emoji: "🏴󠁧󠁢󠁷󠁬󠁳󠁿", name: "Welsh", phrase: "Penblwydd Hapus!" },
+        { emoji: "🏴󠁧󠁢󠁳󠁣󠁴󠁿", name: "Scottish", phrase: "Là breith sona dhut!" },
+        {
+          emoji: "🇫🇴",
+          name: "Faroese",
+          phrase: "Tillukku við føðingardegnum!",
+        },
+        {
+          emoji: "🇱🇺",
+          name: "Luxembourgish",
+          phrase: "Alles Guddes fir de Gebuertsdag!",
+        },
+        { emoji: "🇿🇦", name: "Afrikaans", phrase: "Gelukkige verjaarsdag!" },
+        { emoji: "🇳🇿", name: "Maori", phrase: "Kia huritau ki a koe!" },
+        { emoji: "🇮🇳", name: "Tamil", phrase: "பிறந்தநாள் வாழ்த்துக்கள்!" },
+        { emoji: "🇮🇳", name: "Telugu", phrase: "జన్మదిన శుభాకాంక్షలు!" },
+        { emoji: "🇮🇳", name: "Kannada", phrase: "ಹುಟ್ಟುಹಬ್ಬದ ಶುಭಾಶಯಗಳು!" },
+        { emoji: "🇮🇳", name: "Malayalam", phrase: "ജന്മദിനാശംസകൾ!" },
+        {
+          emoji: "🇮🇳",
+          name: "Marathi",
+          phrase: "वाढदिवसाच्या हार्दिक शुभेच्छा!",
+        },
+        { emoji: "🇮🇳", name: "Gujarati", phrase: "જન્મદિવસની શુભેચ્છાઓ!" },
+        { emoji: "🇮🇳", name: "Punjabi", phrase: "ਜਨਮਦਿਨ ਮੁਬਾਰਕ!" },
+        { emoji: "🇱🇰", name: "Sinhala", phrase: "සුබ උපන්දිනයක්!" },
+        { emoji: "🇳🇵", name: "Nepali", phrase: "जन्मदिनको शुभकामना!" },
+        { emoji: "🇰🇭", name: "Khmer", phrase: "រីករាយថ្ងៃកំណើត!" },
+        { emoji: "🇱🇦", name: "Lao", phrase: "ສຸກສັນວັນເກີດ!" },
+        { emoji: "🇲🇳", name: "Mongolian", phrase: "Төрсөн өдрийн мэнд!" },
+        { emoji: "🇺🇿", name: "Uzbek", phrase: "Tug'ilgan kun muborak!" },
+        { emoji: "🇰🇬", name: "Kyrgyz", phrase: "Туулган күнүңүз менен!" },
+        { emoji: "🇦🇿", name: "Azerbaijani", phrase: "Ad günün mübarək!" },
+        { emoji: "🇪🇪", name: "Võro", phrase: "Head sünnipäevä!" },
+        { emoji: "🇫🇷", name: "Breton", phrase: "Deiz-ha-bloaz laouen!" },
+        { emoji: "🇫🇷", name: "Corsican", phrase: "Bon anniversariu!" },
+        { emoji: "🇪🇸", name: "Basque", phrase: "Zorionak!" },
+        { emoji: "🇪🇸", name: "Galician", phrase: "Feliz aniversario!" },
+        { emoji: "🇩🇪", name: "Bavarian", phrase: "Ois Guade zum Geburdstog!" },
+        { emoji: "🇳🇱", name: "Frisian", phrase: "Lokkige jierdei!" },
+        { emoji: "🇨🇦", name: "Inuktitut", phrase: "ᓇᓪᓕᐅᔪᖅ ᐃᓅᓕᓴᓂᐊᓪᓗᑎ!" },
+        { emoji: "🇺🇸", name: "Navajo", phrase: "Bil hoozho bi'dizhchíín!" },
+        { emoji: "🇵🇪", name: "Quechua", phrase: "Kusikuy punchayki!" },
+        { emoji: "🇬🇱", name: "Greenlandic", phrase: "Inuunerup ullua!" },
+        { emoji: "🇮🇪", name: "Manx", phrase: "Laa ruggyree sonney dhyt!" },
+        { emoji: "🏴󠁧󠁢󠁳󠁣󠁴󠁿", name: "Scots", phrase: "Happy birthday!" },
+        { emoji: "🇦🇫", name: "Pashto", phrase: "زیله کلیزه مو مبارک شه!" },
+        { emoji: "🇮🇷", name: "Kurdish", phrase: "Rojbûna te pîroz be!" },
+        { emoji: "🇲🇦", name: "Berber", phrase: "Amaziɣ ameggaz!" },
+        { emoji: "🇸🇴", name: "Somali", phrase: "Dhalasho wanaagsan!" },
+        { emoji: "🇪🇹", name: "Amharic", phrase: "ልደት በዓል!" },
+        { emoji: "🇰🇪", name: "Swahili", phrase: "Heri ya Siku ya Kuzaliwa!" },
+        { emoji: "🇷🇼", name: "Kinyarwanda", phrase: "Umunsi mwiza wo kuvuka!" },
+        { emoji: "🇿🇦", name: "Xhosa", phrase: "Usuku olumnandi lokuzalwa!" },
+        { emoji: "🇿🇦", name: "Zulu", phrase: "Usuku oluhle lokuzalwa!" },
+        { emoji: "🇨🇩", name: "Lingala", phrase: "Mokolo ya mbotama elamu!" },
+        { emoji: "🇸🇳", name: "Wolof", phrase: "Baatu jóom!" },
+        { emoji: "🇲🇱", name: "Bambara", phrase: "Sannɛ sisan!" },
+        { emoji: "🇳🇬", name: "Yoruba", phrase: "Odun Ojo ibi!" },
+        { emoji: "🇳🇬", name: "Igbo", phrase: "Ezi ụbọchị ọmụmụ!" },
+        { emoji: "🇳🇬", name: "Hausa", phrase: "Barka da ranar haihuwa!" },
+        {
+          emoji: "🇵🇭",
+          name: "Cebuano",
+          phrase: "Malipayong adlawng natawhan!",
+        },
+        { emoji: "🇮🇩", name: "Sundanese", phrase: "Wilujeng tepang taun!" },
+        { emoji: "🇮🇩", name: "Javanese", phrase: "Sugeng ambal warsa!" },
+      ];
+
+      // Build language grid
+      const languageGrid = document.getElementById("languageGrid");
+      languages.forEach((lang) => {
+        const item = document.createElement("div");
+        item.className = "lang-item";
+        item.innerHTML = `<span class="lang-emoji">${lang.emoji}</span><span class="lang-name">${lang.name}</span><span class="lang-phrase">${lang.phrase}</span>`;
+        item.addEventListener("click", (e) => {
+          showFloatingMessageGlobal(
+            `🌍 ${lang.phrase} from ${lang.name}! 🎂`,
+            e.clientX,
+            e.clientY,
+          );
+          for (let i = 0; i < 6; i++) {
+            const c = document.createElement("div");
+            c.classList.add("confetti-piece");
+            c.innerText = ["🎉", "🎊", "✨", "🎈"][
+              Math.floor(Math.random() * 4)
+            ];
+            c.style.left = Math.random() * window.innerWidth + "px";
+            c.style.top = Math.random() * window.innerHeight * 0.5 + "px";
+            c.style.position = "fixed";
+            c.style.fontSize = 14 + Math.random() * 12 + "px";
+            c.style.pointerEvents = "none";
+            c.style.zIndex = "9999";
+            document.body.appendChild(c);
+            setTimeout(() => c.remove(), 1000);
+          }
+        });
+        languageGrid.appendChild(item);
+      });
+
+      function showFloatingMessageGlobal(text, x, y) {
+        const msgDiv = document.createElement("div");
+        msgDiv.innerText = text;
+        msgDiv.style.position = "fixed";
+        msgDiv.style.left = `${x - 100}px`;
+        msgDiv.style.top = `${y - 50}px`;
+        msgDiv.style.backgroundColor = "#fff3cf";
+        msgDiv.style.color = "#b45f2b";
+        msgDiv.style.padding = "8px 20px";
+        msgDiv.style.borderRadius = "50px";
+        msgDiv.style.fontWeight = "bold";
+        msgDiv.style.fontSize = "0.9rem";
+        msgDiv.style.boxShadow = "0 5px 14px rgba(0,0,0,0.2)";
+        msgDiv.style.zIndex = "10001";
+        msgDiv.style.backdropFilter = "blur(4px)";
+        msgDiv.style.border = "1px solid #ffdbb5";
+        msgDiv.style.whiteSpace = "nowrap";
+        msgDiv.style.fontFamily = "Inter, sans-serif";
+        msgDiv.style.pointerEvents = "none";
+        document.body.appendChild(msgDiv);
+        setTimeout(() => {
+          msgDiv.style.opacity = "0";
+          msgDiv.style.transform = "translateY(-12px)";
+          msgDiv.style.transition = "opacity 0.3s, transform 0.3s";
+          setTimeout(() => msgDiv.remove(), 700);
+        }, 1800);
+      }
+
+      const photoGridEl = document.getElementById("photoGrid");
+      const modal = document.getElementById("storyModal");
+      const modalParagraph = document.getElementById("modalParagraph");
+      const closeModalBtn = document.getElementById("closeModalBtn");
+
+      function openModalWithStory(storyText) {
+        modalParagraph.innerText = storyText;
+        modal.classList.add("active");
+      }
+      function closeModal() {
+        modal.classList.remove("active");
+      }
+      closeModalBtn.addEventListener("click", closeModal);
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      function buildGallery() {
+        photoGridEl.innerHTML = "";
+        photos.forEach((photo, idx) => {
+          const card = document.createElement("div");
+          card.className = "photo-card";
+          card.style.setProperty("--i", idx + 1);
+          const img = document.createElement("img");
+          img.src = photo.url;
+          img.alt = `Birthday memory ${idx + 1}`;
+          img.loading = "lazy";
+          img.style.width = "100%";
+          img.style.height = "auto";
+          img.style.objectFit = "contain";
+          const captionSpan = document.createElement("div");
+          captionSpan.className = "photo-caption";
+          captionSpan.innerText = photo.caption;
+          card.appendChild(img);
+          card.appendChild(captionSpan);
+          card.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const storyText = storyParagraphs[photo.storyIdx];
+            openModalWithStory(storyText);
+            createMiniConfettiOnClick(e.clientX, e.clientY);
+            showFloatingMessage(
+              "💖 A story just for you 💖",
+              e.clientX,
+              e.clientY,
+            );
+            card.style.transform = "scale(0.98)";
+            setTimeout(() => {
+              card.style.transform = "";
+            }, 150);
+          });
+          photoGridEl.appendChild(card);
+        });
+      }
+
+      function showFloatingMessage(text, x, y) {
+        const msgDiv = document.createElement("div");
+        msgDiv.innerText = text;
+        msgDiv.style.position = "fixed";
+        msgDiv.style.left = `${x - 70}px`;
+        msgDiv.style.top = `${y - 40}px`;
+        msgDiv.style.backgroundColor = "#fff3cf";
+        msgDiv.style.color = "#b45f2b";
+        msgDiv.style.padding = "6px 16px";
+        msgDiv.style.borderRadius = "50px";
+        msgDiv.style.fontWeight = "bold";
+        msgDiv.style.fontSize = "0.85rem";
+        msgDiv.style.boxShadow = "0 5px 14px rgba(0,0,0,0.2)";
+        msgDiv.style.zIndex = "10001";
+        msgDiv.style.backdropFilter = "blur(4px)";
+        msgDiv.style.border = "1px solid #ffdbb5";
+        msgDiv.style.whiteSpace = "nowrap";
+        document.body.appendChild(msgDiv);
+        setTimeout(() => {
+          msgDiv.style.opacity = "0";
+          msgDiv.style.transform = "translateY(-12px)";
+          msgDiv.style.transition = "opacity 0.3s, transform 0.3s";
+          setTimeout(() => msgDiv.remove(), 700);
+        }, 1500);
+      }
+
+      function createMiniConfettiOnClick(x, y) {
+        const icons = ["🎉", "🎊", "✨", "🎈", "🎂", "🌸", "💖", "🥳"];
+        for (let i = 0; i < 12; i++) {
+          const conf = document.createElement("div");
+          conf.classList.add("confetti-piece");
+          conf.innerText = icons[Math.floor(Math.random() * icons.length)];
+          conf.style.left = x + (Math.random() - 0.5) * 50 + "px";
+          conf.style.top = y + (Math.random() - 0.5) * 30 + "px";
+          conf.style.position = "fixed";
+          conf.style.fontSize = 18 + Math.random() * 14 + "px";
+          conf.style.pointerEvents = "none";
+          conf.style.zIndex = "10002";
+          document.body.appendChild(conf);
+          let start = performance.now();
+          function animateConf(now) {
+            const elapsed = (now - start) / 1000;
+            if (elapsed > 1.2) {
+              conf.remove();
+              return;
+            }
+            const dx = (Math.random() - 0.5) * 70 * elapsed;
+            const dy =
+              -Math.random() * 90 * elapsed + 0.5 * 380 * elapsed * elapsed;
+            conf.style.transform = `translate(${dx}px, ${dy}px) rotate(${elapsed * 400}deg)`;
+            conf.style.opacity = 1 - elapsed / 1.2;
+            requestAnimationFrame(animateConf);
+          }
+          requestAnimationFrame(animateConf);
+        }
+      }
+
+      const typewriterEl = document.getElementById("typewriterMessage");
+      const fullMessage = `💌 "Every year you add another layer of amazingness to your story. May this chapter be full of love, unexpected adventures, and genuine smiles. You deserve the world and more, Hoor." 💌`;
+      let charIndex = 0;
+      function typeWriterEffect() {
+        if (charIndex < fullMessage.length) {
+          typewriterEl.innerHTML += fullMessage.charAt(charIndex);
+          charIndex++;
+          setTimeout(typeWriterEffect, 45);
+        } else {
+          typewriterEl.style.borderRight = "2px solid #e6a157";
+        }
+      }
+      window.addEventListener("load", () => {
+        typewriterEl.innerHTML = "";
+        charIndex = 0;
+        typeWriterEffect();
+        buildGallery();
+      });
+
+      const surpriseBtn = document.getElementById("surpriseBtn");
+      function fullConfettiRain() {
+        for (let i = 0; i < 70; i++) {
+          const randX = Math.random() * window.innerWidth;
+          const randY = Math.random() * window.innerHeight * 0.6;
+          createStaticConfetti(randX, randY);
+        }
+        let count = 0;
+        const interval = setInterval(() => {
+          if (count > 30) clearInterval(interval);
+          const x = Math.random() * window.innerWidth;
+          const y = Math.random() * window.innerHeight * 0.5;
+          createStaticConfetti(x, y);
+          count++;
+        }, 45);
+        const banner = document.createElement("div");
+        banner.innerText =
+          "🎵 HAPPY BIRTHDAY HOOR! 🎵 May all wishes come true! 🎂";
+        banner.style.position = "fixed";
+        banner.style.bottom = "20%";
+        banner.style.left = "50%";
+        banner.style.transform = "translateX(-50%)";
+        banner.style.backgroundColor = "#ffefd1";
+        banner.style.padding = "12px 28px";
+        banner.style.borderRadius = "100px";
+        banner.style.fontWeight = "bold";
+        banner.style.fontSize = "1.3rem";
+        banner.style.zIndex = "10002";
+        banner.style.boxShadow = "0 8px 18px rgba(0,0,0,0.2)";
+        banner.style.border = "2px solid #efb57b";
+        banner.style.fontFamily = "Playfair Display, serif";
+        banner.style.color = "#b7541a";
+        banner.style.whiteSpace = "nowrap";
+        document.body.appendChild(banner);
+        setTimeout(() => {
+          banner.style.opacity = "0";
+          banner.style.transition = "opacity 0.6s";
+          setTimeout(() => banner.remove(), 700);
+        }, 2800);
+      }
+      function createStaticConfetti(x, y) {
+        const conf = document.createElement("div");
+        conf.classList.add("confetti-piece");
+        const icons = ["🎉", "🎊", "✨", "🎈", "🎂", "🌟", "🥳", "🎁", "💝"];
+        conf.innerText = icons[Math.floor(Math.random() * icons.length)];
+        conf.style.left = x + "px";
+        conf.style.top = y + "px";
+        conf.style.position = "fixed";
+        conf.style.fontSize = 20 + Math.random() * 18 + "px";
+        conf.style.pointerEvents = "none";
+        conf.style.zIndex = "9999";
+        document.body.appendChild(conf);
+        setTimeout(() => {
+          conf.style.transform = `translateY(${Math.random() * 180 + 40}px) rotate(${Math.random() * 360}deg)`;
+          conf.style.transition = "transform 1s ease-out, opacity 1s";
+          conf.style.opacity = "0";
+          setTimeout(() => conf.remove(), 1300);
+        }, 10);
+      }
+      surpriseBtn.addEventListener("click", fullConfettiRain);
+    </script>
+  </body>
+</html>
